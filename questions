@@ -1,0 +1,131 @@
+const QUESTIONS_DATA = [
+  {
+    "topic": "antique",
+    "q": "Quel élément est fréquent dans les représentations égyptiennes ?",
+    "a": [
+      "La combinaison de plusieurs points de vue",
+      "La photographie",
+      "La perspective à un point de fuite"
+    ],
+    "correct": 0,
+    "why": "Les figures égyptiennes combinent souvent profil et frontalité."
+  },
+  {
+    "topic": "antique",
+    "q": "Le Discobole représente…",
+    "a": [
+      "Un musicien",
+      "Un lanceur de disque",
+      "Un empereur"
+    ],
+    "correct": 1,
+    "why": "Le Discobole montre un athlète au moment du lancer."
+  },
+  {
+    "topic": "antique",
+    "q": "L’original grec du Discobole est conservé intact.",
+    "a": [
+      "Vrai",
+      "Faux"
+    ],
+    "correct": 1,
+    "why": "Il est perdu et connu grâce à des copies romaines."
+  },
+  {
+    "topic": "renaissance",
+    "q": "La perspective linéaire permet surtout de…",
+    "a": [
+      "Créer une profondeur",
+      "Dorer une surface",
+      "Sculpter le marbre"
+    ],
+    "correct": 0,
+    "why": "Les lignes convergentes suggèrent l’espace en trois dimensions."
+  },
+  {
+    "topic": "renaissance",
+    "q": "Quel artiste a peint La Joconde ?",
+    "a": [
+      "Botticelli",
+      "Léonard de Vinci",
+      "Renoir"
+    ],
+    "correct": 1,
+    "why": "Léonard de Vinci est l’auteur de La Joconde."
+  },
+  {
+    "topic": "renaissance",
+    "q": "Le sfumato se caractérise par…",
+    "a": [
+      "Des contours très durs",
+      "Des transitions douces",
+      "Des formes géométriques"
+    ],
+    "correct": 1,
+    "why": "Le sfumato fond subtilement les contours et les ombres."
+  },
+  {
+    "topic": "impressionnisme",
+    "q": "Qui a peint Impression, soleil levant ?",
+    "a": [
+      "Monet",
+      "Mucha",
+      "Klimt"
+    ],
+    "correct": 0,
+    "why": "Claude Monet a peint cette toile en 1872."
+  },
+  {
+    "topic": "impressionnisme",
+    "q": "Les impressionnistes s’intéressent aux variations de lumière.",
+    "a": [
+      "Vrai",
+      "Faux"
+    ],
+    "correct": 0,
+    "why": "La lumière et ses changements sont essentiels à nombre de leurs œuvres."
+  },
+  {
+    "topic": "impressionnisme",
+    "q": "Bal du moulin de la Galette montre…",
+    "a": [
+      "Une bataille antique",
+      "Une fête parisienne",
+      "Une scène mythologique"
+    ],
+    "correct": 1,
+    "why": "Renoir représente une scène de loisirs à Paris."
+  },
+  {
+    "topic": "nouveau",
+    "q": "Quel motif évoque souvent l’Art nouveau ?",
+    "a": [
+      "Les courbes végétales",
+      "Les pixels",
+      "Les plans techniques uniquement"
+    ],
+    "correct": 0,
+    "why": "L’Art nouveau emprunte souvent ses lignes au monde vivant."
+  },
+  {
+    "topic": "nouveau",
+    "q": "L’Art nouveau concerne aussi les affiches et les meubles.",
+    "a": [
+      "Vrai",
+      "Faux"
+    ],
+    "correct": 0,
+    "why": "Il traverse de nombreux arts décoratifs et appliqués."
+  },
+  {
+    "topic": "nouveau",
+    "q": "Qui est célèbre pour ses affiches Art nouveau ?",
+    "a": [
+      "Myron",
+      "Mucha",
+      "Monet"
+    ],
+    "correct": 1,
+    "why": "Alphonse Mucha est connu pour ses affiches décoratives."
+  }
+];
