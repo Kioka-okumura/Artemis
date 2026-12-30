@@ -1,0 +1,2 @@
+const DATA = { courses: COURSES_DATA, works: WORKS_DATA, questions: QUESTIONS_DATA };
+const { courses, works, questions } = DATA;
