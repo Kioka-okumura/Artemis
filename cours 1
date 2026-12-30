@@ -1,0 +1,10 @@
+const COURSES_DATA = [
+  {
+    "id": "premiere-analyse",
+    "title": "Première analyse",
+    "era": "Histoire des arts",
+    "emoji": "🔎",
+    "description": "Apprendre à observer et décrire une œuvre d’art par étapes.",
+    "sections": []
+  }
+];
