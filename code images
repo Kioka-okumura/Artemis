@@ -1,0 +1,4 @@
+
+const ARTEMIS_DIOR_IMAGE="images/illustration-001.jpg";
+const ARTEMIS_LEONARD_IMAGES=["images/illustration-002.jpg","images/illustration-003.jpg","images/illustration-004.jpg","images/illustration-005.jpg"];
+const ARTEMIS_RENAISSANCE_IMAGES=["images/illustration-006.jpg","images/illustration-007.jpg","images/illustration-008.jpg","images/illustration-009.jpg","images/illustration-010.jpg"];
